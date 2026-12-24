@@ -1,16 +1,16 @@
 {
     "packageName":  "com.cinemaplus.player",
-    "versionCode":  3,
-    "versionName":  "1.2.0",
+    "versionCode":  4,
+    "versionName":  "1.3.0",
     "title":  "تحسين في الأداء",
     "message":  "تحسين في الأداء والاستقرار العام لمشغل video player.",
     "releaseNotes":  [
                          "تحسين في الأداء",
                          "تحسين استقرار المشغل وسرعة الاستجابة"
                      ],
-    "forceUpdate":  false,
-    "sha256":  "10ce44c5feeadb13ca5001f879c8863c9b3c73d71aa17d22f935a961131e44f2",
+    "forceUpdate":  true,
+    "sha256":  "a8c194c471a4cf349ffd48c4b72a2d4ea819fd5173623c82fda5b5cda85ead17",
     "certSha256":  "2077dfef74effec14a9520d62e8e7f1d6b5e27aee9393693697328770cc3c1c7",
-    "fileSize":  15956097,
-    "downloadUrl":  "https://raw.githubusercontent.com/ahmmeedkl/cinema-plus-updates/main/cinema-plus-player-v1.2.0-3.apk"
+    "fileSize":  15955421,
+    "downloadUrl":  "https://raw.githubusercontent.com/ahmmeedkl/cinema-plus-updates/main/cinema-plus-player-v1.3.0-4.apk"
 }
