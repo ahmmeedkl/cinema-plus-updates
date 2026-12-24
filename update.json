@@ -1,7 +1,7 @@
 {
     "packageName":  "com.ostora.frontend",
-    "versionCode":  6,
-    "versionName":  "1.5.0",
+    "versionCode":  7,
+    "versionName":  "1.6.0",
     "title":  "تحسين في الأداء",
     "message":  "تحسين في الأداء والاستقرار العام لتطبيق سينما بلس.",
     "releaseNotes":  [
@@ -9,8 +9,8 @@
                          "تحسين استقرار التطبيق وسرعة الاستجابة"
                      ],
     "forceUpdate":  true,
-    "sha256":  "6639509e0d21483b8a70b7d9264d6715792812bc5b6431526356e36ad080a740",
+    "sha256":  "b9d271809117ae854341deb905ffbc7f9ec553e0f8c1ebb7c73f6ec3e18192fe",
     "certSha256":  "2077dfef74effec14a9520d62e8e7f1d6b5e27aee9393693697328770cc3c1c7",
-    "fileSize":  7038704,
-    "downloadUrl":  "https://raw.githubusercontent.com/ahmmeedkl/cinema-plus-updates/main/cinema-plus-v1.5.0-6.apk"
+    "fileSize":  7040308,
+    "downloadUrl":  "https://raw.githubusercontent.com/ahmmeedkl/cinema-plus-updates/main/cinema-plus-v1.6.0-7.apk"
 }
