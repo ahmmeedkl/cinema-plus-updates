@@ -1,4 +1,4 @@
-﻿{
+{
     "packageName":  "com.ostora.frontend",
     "versionCode":  3,
     "versionName":  "1.2.0",
@@ -13,5 +13,5 @@
     "sha256":  "a95845429297711c1b7e308b628348cfa8f36e8dc82d7fe262f4a43387b838c0",
     "certSha256":  "2077dfef74effec14a9520d62e8e7f1d6b5e27aee9393693697328770cc3c1c7",
     "fileSize":  6917317,
-    "downloadUrl":  "https://github.com/ahmmeedkl/cinema-plus-updates/releases/download/v1.2.0/cinema-plus-v1.2.0-3.apk"
+    "downloadUrl":  "https://raw.githubusercontent.com/ahmmeedkl/cinema-plus-updates/main/cinema-plus-v1.2.0-3.apk"
 }
